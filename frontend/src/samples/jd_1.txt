@@ -1,0 +1,20 @@
+Job Title: Full-Stack Developer (React + Node)
+
+Responsibilities
+- Build React user interfaces.
+- Develop REST APIs using Node.js and Express.
+- Work with PostgreSQL for database design and performance tuning.
+- Integrate with AWS services (S3, SQS) where needed.
+
+Required Skills (Must Have)
+- React
+- Node.js and Express
+- PostgreSQL
+- REST API development
+
+Nice to Have
+- TypeScript
+- Docker
+- Testing with Jest
+- CI/CD workflows
+

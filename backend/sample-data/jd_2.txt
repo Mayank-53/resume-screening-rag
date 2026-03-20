@@ -1,0 +1,24 @@
+Job Title: Backend Engineer (APIs & Data)
+
+We are seeking a backend engineer to design APIs and data pipelines.
+
+Responsibilities
+- Implement scalable REST APIs in Node.js/Express.
+- Build and optimize SQL queries and database schemas in PostgreSQL.
+- Ensure secure authentication using OAuth2.
+- Create background jobs and integrate with queues (e.g., SQS).
+- Collaborate on CI/CD and automated testing.
+
+Must-Have Skills
+- Node.js
+- Express
+- PostgreSQL
+- OAuth2
+- REST APIs
+
+Nice-to-Have
+- Redis caching
+- Docker
+- Jest
+- AWS SQS
+

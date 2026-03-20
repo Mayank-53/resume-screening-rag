@@ -1,0 +1,24 @@
+Alex Sharma
+Backend Software Engineer
+
+Summary
+Backend focused engineer with 5 years of experience designing scalable APIs and data pipelines. Skilled in JavaScript/TypeScript, Node.js, and relational databases.
+
+Skills
+Node.js, Express, PostgreSQL, REST APIs, OAuth2, AWS, Docker, CI/CD, Redis, Testing (Jest)
+
+Experience
+Backend Developer | BrightWare | 2021 - Present
+- Designed REST APIs in Node.js/Express for user authentication and billing.
+- Implemented OAuth2 flows and token validation.
+- Built PostgreSQL schema migrations and optimized queries.
+- Deployed services to AWS using Docker and GitHub Actions.
+
+Software Engineer | DataForge | 2018 - 2021
+- Developed data ingestion services and background workers.
+- Improved reliability with automated tests and monitoring.
+- Collaborated with front-end team to integrate API endpoints.
+
+Education
+M.Tech Software Engineering, Tech Institute | 2016 - 2018
+

@@ -1,0 +1,15 @@
+Alex Sharma
+Backend Software Engineer
+
+Skills
+Node.js, Express, PostgreSQL, REST APIs, OAuth2, AWS, Docker, CI/CD, Redis, Jest
+
+Experience
+Backend Developer | BrightWare | 2021 - Present
+- Designed REST APIs in Node.js/Express for user authentication and billing.
+- Implemented OAuth2 flows and token validation.
+- Built PostgreSQL migrations and optimized SQL queries.
+
+Education
+M.Tech Software Engineering, Tech Institute | 2016 - 2018
+

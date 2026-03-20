@@ -1,0 +1,23 @@
+Mayank Kishor
+Software Engineer
+
+Summary
+Full-stack developer with 4+ years of experience building React and Node.js applications. Strong experience with REST APIs, PostgreSQL, and cloud deployments.
+
+Skills
+JavaScript, TypeScript, React, Redux, Node.js, Express, PostgreSQL, REST APIs, AWS, Git, Docker, Jest
+
+Experience
+Frontend Engineer | Acme Corp | 2022 - Present
+- Built responsive React UI for internal dashboards using Redux and React Router.
+- Implemented client-side caching and improved page load times.
+- Collaborated with backend team to design REST endpoints.
+
+Backend Engineer | Nova Systems | 2020 - 2022
+- Developed Node.js services with Express and PostgreSQL for payments workflows.
+- Wrote SQL queries, indexes, and optimized slow queries.
+- Built background jobs and integrated with AWS SQS.
+
+Education
+B.Tech Computer Science, State University | 2016 - 2020
+
